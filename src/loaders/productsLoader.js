@@ -1,5 +1,8 @@
 export default async function fetchProductsLoader() {
-	const res = await fetch('http://localhost:9000/products');
+	const url = import.meta.env.DEV
+		? 'http://localhost:9000/products'
+		: `${import.meta.env.BASE_URL}products.json`;
+	const res = await fetch(url);
 
 	if (!res.ok) {
 		throw new Error(

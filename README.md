@@ -2,6 +2,10 @@
 
 A Vite + React + React Router project that demonstrates data loading from a local JSON API, category navigation, and product details.
 
+**Live demo:** https://erix319.github.io/react-router-data-loading-ii/
+
+In production the loaders read static `categories.json` / `products.json` files served from `public/`; in local dev they hit the `json-server` API instead (see below).
+
 ## 🚀 Project overview
 
 - Uses `react-router-dom` v7 with `createBrowserRouter` and route loaders
